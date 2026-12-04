@@ -1,7 +1,8 @@
 use advent_2026_rust::days::day1::{part_one_calculation, part_two_calculation};
+use advent_2026_rust::{AdventDay, load_input};
 
 fn main() {
-    let input = include_str!("../inputs/day1_ex1.txt");
+    let input = load_input(AdventDay::ONE);
 
     let input: Vec<usize> = input
         .lines()
