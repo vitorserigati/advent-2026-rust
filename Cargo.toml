@@ -1,6 +1,8 @@
 [package]
-name = "advent-of-code-rust"
+name = "advent-2026-rust"
 version = "0.1.0"
 edition = "2024"
+author = "Vitor Serigati de Oliveira Basso"
+repository = "https://github.com/vitorserigati/advent-2026-rust"
 
 [dependencies]

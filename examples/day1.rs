@@ -1,4 +1,4 @@
-use advent_of_code_rust::days::day1::{part_one_calculation, part_two_calculation};
+use advent_2026_rust::days::day1::{part_one_calculation, part_two_calculation};
 
 fn main() {
     let input = include_str!("../inputs/day1_ex1.txt");
